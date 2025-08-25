@@ -1,0 +1,22 @@
+ul.breadcrumb {
+    list-style-type: none;
+    padding: 10px 25px;
+}
+
+ul.breadcrumb li {
+    display: inline;
+}
+
+ul.breadcrumb li+li:before {
+    padding: 10px;
+    content: "/";
+}
+
+ul.breadcrumb li a {
+    text-decoration: none;
+}
+
+ul.breadcrumb li a:hover {
+    text-decoration: underline;
+    background-color: lightgray;
+}
